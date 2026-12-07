@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.sqwerxx.codify",
+  "appName": "Codify",
+  "webDir": "www",
+  "server": {
+    "url": "https://sqwerxx.github.io/codify-source/",
+    "cleartext": false
+  }
+}
